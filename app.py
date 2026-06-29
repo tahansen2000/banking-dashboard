@@ -4,7 +4,7 @@ import plotly.express as px
 
 #datasets
 df = pd.read_csv("Banking.csv")
-df2 = pd.read_csv("Dailytransactions.csv")
+df2 = pd.read_csv("DailyTransactions.csv")
 
 #streamlit Setup
 st.set_page_config(layout="wide")
